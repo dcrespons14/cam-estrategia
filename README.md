@@ -12,7 +12,7 @@ El modelo permite aislar el efecto que los Attack Modes tienen en la estrategia 
 
 El objetivo es entender qué son las soluciones estocásticas y cómo interpretar los resultados de una simulación Monte Carlo.
 
-Los ejemplos ejecutables están en `notebooks/3.7 - Caso práctico simulaciones Monte Carlo/`:
+Los ejemplos ejecutables están en `notebooks/3.8 - Caso práctico simulaciones Monte Carlo/`:
 
 - `race_example.ipynb`: simula una carrera y dibuja las posiciones.
 - `monte_carlo_example.ipynb`: compara vueltas de activación para un piloto con
