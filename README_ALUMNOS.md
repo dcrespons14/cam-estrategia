@@ -22,7 +22,7 @@ Para comprobar que todo funciona:
 
 ## En Colab
 
-Abre los cuadernos desde https://github.com/dcrespons14/cam-estrategia-aula. La primera celda
+Abre los cuadernos utilizando los links relevantes. La primera celda
 pide la contraseña y clona este repositorio en la carpeta `curso-motorsport/`,
 donde puedes leer y editar el código desde el panel Archivos. Tras modificar un
 módulo ya importado, reinicia la sesión y vuelve a ejecutar las celdas de acceso
